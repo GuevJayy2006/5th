@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#dce6c5">
+  <title>My Love</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <audio id="backgroundMusic" src="music/With%20You%20%E2%80%93%20Asumuh%20Lyrics.mp3" autoplay loop preload="auto"></audio>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Play background music" hidden>♫ Play music</button>
+    <div class="petal-field" aria-hidden="true">
+      <span>❀</span><span>♥</span><span>✿</span><span>❀</span>
+      <span>♥</span><span>✿</span><span>❀</span><span>♥</span>
+    </div>
+    <section class="page active" id="intro" aria-label="Introduction">
+      <div class="intro-content">
+        <div class="heart-wrap" id="heartWrap">
+          <div class="heart" aria-hidden="true">♥</div>
+          <div class="heart-glow" aria-hidden="true"></div>
+        </div>
+        <h1 class="intro-message" id="introMessage">I love you so much myloveee</h1>
+        <button class="main-button hidden" id="introContinue">CONTINUE</button>
+      </div>
+    </section>
+
+    <section class="page" id="question" aria-label="Question">
+      <div class="question-card">
+        <h1>Do you still love me?</h1>
+        <div class="answer-area">
+          <button class="yes-button" id="yesButton">Yes</button>
+          <button class="no-button" id="noButton">No</button>
+        </div>
+        <p class="yehey hidden" id="yehey">Yeheeeyy i knew it bleee</p>
+        <button class="main-button hidden" id="questionContinue">CONTINUE</button>
+      </div>
+    </section>
+
+    <section class="page" id="letterPage" aria-label="Letter">
+      <div class="letter-stage">
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the letter">
+          <div class="envelope-back"></div>
+          <div class="letter-peek"></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-address">To: ALkhim Cabana (Mylovee)
+          </div>
+          <div class="envelope-flap"></div>
+          <div class="seal">♥</div>
+        </div>
+        <p class="tap-hint" id="tapHint">Tap to open your letter</p>
+        <article class="paper hidden" id="paper">
+          <div class="paper-inner">
+            <div class="letter-text" id="letterText"></div>
+            <div class="signature hidden" id="signature">My future wifee🪻💐</div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
